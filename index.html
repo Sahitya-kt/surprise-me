@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahitya KT Surprise</title>
+    <style>
+        body {
+            background: #000;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Courier New', monospace;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .message-container {
+            border-right: 2px solid #fff;
+            white-space: nowrap;
+            overflow: hidden;
+            width: fit-content;
+            animation: typing 3.5s steps(30), blink 0.5s infinite step-end;
+        }
+
+        h1 {
+            font-size: 1.2rem;
+            margin: 0;
+        }
+
+        @keyframes typing {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 100%
+            }
+        }
+
+        @keyframes blink {
+            50% {
+                border-color: transparent
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="message-container">
+        <h1>Nothing Here jus kidding by - Sahitya KT.</h1>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
